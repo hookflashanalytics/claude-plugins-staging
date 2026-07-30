@@ -1,0 +1,16 @@
+{
+  "name": "hookflash-staging",
+  "owner": {
+    "name": "Hookflash AI Ops",
+    "email": "connor.jennings@hookflash.co.uk"
+  },
+  "description": "Hookflash skills in testing — install only when AI Ops asks you to. Not certified; expect rough edges.",
+  "plugins": [
+    {
+      "name": "hookflash-skills-staging",
+      "source": "./plugins/hookflash-skills-staging",
+      "description": "Hookflash skills under test: SEO and analytics workflows, results analysis, slide decks, UX audits and mockups. Requires the hookflash-skills plugin for the Tether connection.",
+      "version": "0.1.0"
+    }
+  ]
+}
